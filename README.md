@@ -39,6 +39,8 @@ This is a React based personal resume website template. Built with typescript on
 
 > **Note:** This workspace is now shared with a small team. Please coordinate changes so concurrent work does not conflict.
 
+QA OSW-1469 build check.
+
 ## Make it Your Own!
 
 ### 1. Make sure you have what you need
