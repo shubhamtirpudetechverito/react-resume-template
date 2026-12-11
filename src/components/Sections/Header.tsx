@@ -9,7 +9,7 @@ import {useNavObserver} from '../../hooks/useNavObserver';
 
 export const headerID = 'headerNav';
 
-const SECTION_LABELS: Record<string, string> = {
+const SECTION_LABELS: Partial<Record<SectionId, string>> = {
   [SectionId.Resume]: 'My Portfolio',
 };
 
@@ -122,7 +122,7 @@ const MobileNav: FC<{navSections: SectionId[]; currentSection: SectionId | null}
 );
 
 const NavItem: FC<{
-  section: string;
+  section: SectionId;
   current: boolean;
   activeClass: string;
   inactiveClass: string;
